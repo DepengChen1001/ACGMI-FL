@@ -1,4 +1,3 @@
 # ACGMI-FL
-The implementation and experimental configurations will be released upon publication to facilitate reproducibility.
+To facilitate reproducibility, the implementation and experimental configurations will be publicly released shortly, including the attack framework, training scripts, and evaluation settings.
 
-Our code will release soon.
